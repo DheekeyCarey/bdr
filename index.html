@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Info BDR - Belajar Dari Rumah</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --brand: #1e3a8a;
+    --brand-soft: #dbe5ff;
+    --mark: #fdd835;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --line: #334155;
+      --brand: #93b4ff;
+      --brand-soft: #243a73;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 28px 18px 48px; }
+
+  header { border-left: 6px solid var(--mark); padding-left: 14px; margin-bottom: 28px; }
+  h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.01em; color: var(--brand); }
+  .sub { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
+  .update { margin: 10px 0 0; font-size: 0.8rem; color: var(--muted); }
+
+  section { margin-bottom: 30px; }
+  h2 { font-size: 1.1rem; margin: 0 0 10px; color: var(--text); }
+  p { margin: 0 0 10px; }
+
+  ol.langkah { margin: 0; padding: 0; list-style: none; counter-reset: langkah; }
+  ol.langkah li {
+    counter-increment: langkah;
+    position: relative;
+    padding: 10px 14px 10px 52px;
+    margin-bottom: 8px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  ol.langkah li::before {
+    content: counter(langkah);
+    position: absolute; left: 14px; top: 10px;
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--brand-soft); color: var(--brand);
+    font-weight: 700; font-size: 0.85rem;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .tabel-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 420px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 700; color: var(--brand); background: var(--brand-soft); }
+  tr:last-child td { border-bottom: 0; }
+
+  .tautan { display: flex; flex-wrap: wrap; gap: 10px; }
+  .tautan a {
+    display: inline-block; padding: 10px 16px;
+    border: 1.5px solid var(--brand); border-radius: 10px;
+    color: var(--brand); font-weight: 600; text-decoration: none;
+  }
+  .tautan a:hover, .tautan a:focus-visible { background: var(--brand); color: var(--surface); outline: none; }
+
+  .catatan { padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--mark); border-radius: 10px; }
+</style>
+</head>
+<body>
+<main>
+
+  <!-- ====================== EDIT DI SINI: JUDUL ====================== -->
+  <header>
+    <h1>Belajar Dari Rumah (BDR)</h1>
+    <p class="sub">Panduan kegiatan belajar di rumah untuk siswa dan orang tua.</p>
+    <p class="update">Diperbarui: 30 November 2026</p>
+  </header>
+
+  <!-- ====================== EDIT DI SINI: LANGKAH KEGIATAN ====================== -->
+  <section>
+    <h2>Yang perlu dikerjakan</h2>
+    <ol class="langkah">
+      <li>Baca materi atau tugas BDR hari ini bersama orang tua.</li>
+      <li>Kerjakan tugas di buku tulis dengan rapi dan tulis tanggalnya.</li>
+      <li>Foto hasil pekerjaan, lalu kirim ke guru kelas sesuai cara yang disepakati.</li>
+      <li>Simpan buku tugas. Guru akan mencatat kehadiran BDR di aplikasi.</li>
+    </ol>
+  </section>
+
+  <!-- ====================== EDIT DI SINI: JADWAL / TABEL ====================== -->
+  <section>
+    <h2>Kegiatan per hari</h2>
+    <div class="tabel-wrap">
+      <table>
+        <thead>
+          <tr><th>Hari</th><th>Kegiatan</th><th>Keterangan</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Senin</td><td>Isi kegiatan hari Senin</td><td>-</td></tr>
+          <tr><td>Selasa</td><td>Isi kegiatan hari Selasa</td><td>-</td></tr>
+          <tr><td>Rabu</td><td>Isi kegiatan hari Rabu</td><td>-</td></tr>
+          <tr><td>Kamis</td><td>Isi kegiatan hari Kamis</td><td>-</td></tr>
+          <tr><td>Jumat</td><td>Isi kegiatan hari Jumat</td><td>-</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ====================== EDIT DI SINI: TAUTAN (hapus bagian ini jika tidak perlu) ====================== -->
+  <section>
+    <h2>Tautan materi</h2>
+    <div class="tautan">
+      <a href="https://example.com/materi-1" target="_blank" rel="noopener">Materi Minggu Ini</a>
+      <a href="https://example.com/lembar-kerja" target="_blank" rel="noopener">Lembar Kerja</a>
+    </div>
+  </section>
+
+  <!-- ====================== EDIT DI SINI: CATATAN ====================== -->
+  <section>
+    <div class="catatan">
+      <p><strong>Catatan guru</strong></p>
+      <p>Tulis pengumuman atau pesan penting untuk siswa dan orang tua di sini.</p>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
