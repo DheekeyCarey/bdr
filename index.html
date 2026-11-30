@@ -38,110 +38,113 @@
     font-size: 16px;
     line-height: 1.6;
   }
-  main { max-width: 720px; margin: 0 auto; padding: 28px 18px 48px; }
+  main { max-width: 900px; margin: 0 auto; padding: 28px 14px 48px; }
 
-  header { border-left: 6px solid var(--mark); padding-left: 14px; margin-bottom: 28px; }
+  header { border-left: 6px solid var(--mark); padding-left: 14px; margin-bottom: 20px; }
   h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.01em; color: var(--brand); }
   .sub { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
-  .update { margin: 10px 0 0; font-size: 0.8rem; color: var(--muted); }
 
-  section { margin-bottom: 30px; }
-  h2 { font-size: 1.1rem; margin: 0 0 10px; color: var(--text); }
-  p { margin: 0 0 10px; }
-
-  ol.langkah { margin: 0; padding: 0; list-style: none; counter-reset: langkah; }
-  ol.langkah li {
-    counter-increment: langkah;
-    position: relative;
-    padding: 10px 14px 10px 52px;
-    margin-bottom: 8px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-  }
-  ol.langkah li::before {
-    content: counter(langkah);
-    position: absolute; left: 14px; top: 10px;
-    width: 26px; height: 26px; border-radius: 50%;
-    background: var(--brand-soft); color: var(--brand);
-    font-weight: 700; font-size: 0.85rem;
-    display: flex; align-items: center; justify-content: center;
-  }
-
-  .tabel-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
-  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 420px; }
-  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { font-weight: 700; color: var(--brand); background: var(--brand-soft); }
-  tr:last-child td { border-bottom: 0; }
-
-  .tautan { display: flex; flex-wrap: wrap; gap: 10px; }
-  .tautan a {
+  .tombol { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+  .tombol a {
     display: inline-block; padding: 10px 16px;
     border: 1.5px solid var(--brand); border-radius: 10px;
     color: var(--brand); font-weight: 600; text-decoration: none;
   }
-  .tautan a:hover, .tautan a:focus-visible { background: var(--brand); color: var(--surface); outline: none; }
+  .tombol a:hover, .tombol a:focus-visible { background: var(--brand); color: var(--surface); outline: none; }
 
-  .catatan { padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--mark); border-radius: 10px; }
+  #status { padding: 14px; text-align: center; color: var(--muted); }
+  #status.galat {
+    background: var(--surface); border: 1px solid var(--line);
+    border-left: 4px solid var(--mark); border-radius: 10px; text-align: left; color: var(--text);
+  }
+
+  #halaman { display: flex; flex-direction: column; gap: 14px; }
+  #halaman canvas {
+    width: 100%; height: auto; display: block;
+    background: #fff; border: 1px solid var(--line); border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.12);
+  }
 </style>
 </head>
 <body>
 <main>
 
-  <!-- ====================== EDIT DI SINI: JUDUL ====================== -->
   <header>
     <h1>Belajar Dari Rumah (BDR)</h1>
     <p class="sub">Panduan kegiatan belajar di rumah untuk siswa dan orang tua.</p>
-    <p class="update">Diperbarui: 30 November 2026</p>
   </header>
 
-  <!-- ====================== EDIT DI SINI: LANGKAH KEGIATAN ====================== -->
-  <section>
-    <h2>Yang perlu dikerjakan</h2>
-    <ol class="langkah">
-      <li>Baca materi atau tugas BDR hari ini bersama orang tua.</li>
-      <li>Kerjakan tugas di buku tulis dengan rapi dan tulis tanggalnya.</li>
-      <li>Foto hasil pekerjaan, lalu kirim ke guru kelas sesuai cara yang disepakati.</li>
-      <li>Simpan buku tugas. Guru akan mencatat kehadiran BDR di aplikasi.</li>
-    </ol>
-  </section>
+  <div class="tombol">
+    <a href="BDR.pdf" target="_blank" rel="noopener">Buka PDF</a>
+    <a href="BDR.pdf" download="BDR.pdf">Unduh PDF</a>
+  </div>
 
-  <!-- ====================== EDIT DI SINI: JADWAL / TABEL ====================== -->
-  <section>
-    <h2>Kegiatan per hari</h2>
-    <div class="tabel-wrap">
-      <table>
-        <thead>
-          <tr><th>Hari</th><th>Kegiatan</th><th>Keterangan</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Senin</td><td>Isi kegiatan hari Senin</td><td>-</td></tr>
-          <tr><td>Selasa</td><td>Isi kegiatan hari Selasa</td><td>-</td></tr>
-          <tr><td>Rabu</td><td>Isi kegiatan hari Rabu</td><td>-</td></tr>
-          <tr><td>Kamis</td><td>Isi kegiatan hari Kamis</td><td>-</td></tr>
-          <tr><td>Jumat</td><td>Isi kegiatan hari Jumat</td><td>-</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- ====================== EDIT DI SINI: TAUTAN (hapus bagian ini jika tidak perlu) ====================== -->
-  <section>
-    <h2>Tautan materi</h2>
-    <div class="tautan">
-      <a href="https://example.com/materi-1" target="_blank" rel="noopener">Materi Minggu Ini</a>
-      <a href="https://example.com/lembar-kerja" target="_blank" rel="noopener">Lembar Kerja</a>
-    </div>
-  </section>
-
-  <!-- ====================== EDIT DI SINI: CATATAN ====================== -->
-  <section>
-    <div class="catatan">
-      <p><strong>Catatan guru</strong></p>
-      <p>Tulis pengumuman atau pesan penting untuk siswa dan orang tua di sini.</p>
-    </div>
-  </section>
+  <div id="status">Memuat BDR...</div>
+  <div id="halaman"></div>
 
 </main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function () {
+  var FILE_PDF = 'BDR.pdf';
+  var statusEl = document.getElementById('status');
+  var wadah = document.getElementById('halaman');
+  var pdfDoc = null;
+  var lebarTerakhir = 0;
+  var timer = null;
+
+  function galat() {
+    statusEl.className = 'galat';
+    statusEl.style.display = 'block';
+    statusEl.innerHTML = 'BDR belum bisa ditampilkan di halaman ini. ' +
+      'Silakan klik tombol <strong>Buka PDF</strong> atau <strong>Unduh PDF</strong> di atas.';
+  }
+
+  async function gambar() {
+    if (!pdfDoc) return;
+    var lebarWadah = wadah.clientWidth || 600;
+    lebarTerakhir = lebarWadah;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var hasil = [];
+    for (var i = 1; i <= pdfDoc.numPages; i++) {
+      var page = await pdfDoc.getPage(i);
+      var v1 = page.getViewport({ scale: 1 });
+      var skala = (lebarWadah / v1.width) * dpr;
+      var vp = page.getViewport({ scale: skala });
+      var canvas = document.createElement('canvas');
+      canvas.width = Math.floor(vp.width);
+      canvas.height = Math.floor(vp.height);
+      await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+      hasil.push(canvas);
+    }
+    wadah.innerHTML = '';
+    hasil.forEach(function (c) { wadah.appendChild(c); });
+  }
+
+  async function mulai() {
+    if (typeof pdfjsLib === 'undefined') { galat(); return; }
+    pdfjsLib.GlobalWorkerOptions.workerSrc =
+      'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    try {
+      // tambahan ?v= agar selalu mengambil PDF terbaru, bukan salinan lama di cache
+      pdfDoc = await pdfjsLib.getDocument({ url: FILE_PDF + '?v=' + Date.now() }).promise;
+      await gambar();
+      statusEl.style.display = 'none';
+    } catch (e) {
+      galat();
+    }
+  }
+
+  window.addEventListener('resize', function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      if (pdfDoc && Math.abs(wadah.clientWidth - lebarTerakhir) > 40) gambar();
+    }, 300);
+  });
+
+  mulai();
+})();
+</script>
 </body>
 </html>
